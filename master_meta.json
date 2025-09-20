@@ -1,0 +1,477 @@
+{
+  "files": {
+    "raw/2025-09-15/health_searches.csv": {
+      "chunks": [
+        {
+          "id": "22",
+          "order": 0
+        },
+        {
+          "id": "23",
+          "order": 1
+        },
+        {
+          "id": "24",
+          "order": 2
+        },
+        {
+          "id": "25",
+          "order": 3
+        },
+        {
+          "id": "26",
+          "order": 4
+        },
+        {
+          "id": "27",
+          "order": 5
+        },
+        {
+          "id": "28",
+          "order": 6
+        },
+        {
+          "id": "29",
+          "order": 7
+        },
+        {
+          "id": "30",
+          "order": 8
+        },
+        {
+          "id": "31",
+          "order": 9
+        },
+        {
+          "id": "32",
+          "order": 10
+        },
+        {
+          "id": "33",
+          "order": 11
+        },
+        {
+          "id": "34",
+          "order": 12
+        },
+        {
+          "id": "35",
+          "order": 13
+        },
+        {
+          "id": "36",
+          "order": 14
+        },
+        {
+          "id": "37",
+          "order": 15
+        },
+        {
+          "id": "38",
+          "order": 16
+        },
+        {
+          "id": "39",
+          "order": 17
+        },
+        {
+          "id": "40",
+          "order": 18
+        },
+        {
+          "id": "41",
+          "order": 19
+        },
+        {
+          "id": "42",
+          "order": 20
+        }
+      ],
+      "created_at": "2025-09-20T20:13:54.807576Z",
+      "replication": 3,
+      "chunk_size": 65536
+    }
+  },
+  "chunks": {
+    "1": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000001.bin",
+        "chunkservers/cs2/chunk_000001.bin",
+        "chunkservers/cs3/chunk_000001.bin"
+      ],
+      "size": 65536,
+      "md5": "c86640f51b2cba56f8757f6022a4ea98"
+    },
+    "2": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000002.bin",
+        "chunkservers/cs2/chunk_000002.bin",
+        "chunkservers/cs3/chunk_000002.bin"
+      ],
+      "size": 65536,
+      "md5": "2369c890f204555fa4e0f6912dc1d89d"
+    },
+    "3": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000003.bin",
+        "chunkservers/cs2/chunk_000003.bin",
+        "chunkservers/cs3/chunk_000003.bin"
+      ],
+      "size": 65536,
+      "md5": "d8b836081c0bbf77d0b8fbc8b0778350"
+    },
+    "4": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000004.bin",
+        "chunkservers/cs2/chunk_000004.bin",
+        "chunkservers/cs3/chunk_000004.bin"
+      ],
+      "size": 65536,
+      "md5": "2dbef0d5c131f52697db837d90e3d4c1"
+    },
+    "5": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000005.bin",
+        "chunkservers/cs2/chunk_000005.bin",
+        "chunkservers/cs3/chunk_000005.bin"
+      ],
+      "size": 65536,
+      "md5": "0c4f95729fbccd46bbc7db2df5ee8a14"
+    },
+    "6": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000006.bin",
+        "chunkservers/cs2/chunk_000006.bin",
+        "chunkservers/cs3/chunk_000006.bin"
+      ],
+      "size": 65536,
+      "md5": "04b73f60ba0829b57ee45956f97be351"
+    },
+    "7": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000007.bin",
+        "chunkservers/cs2/chunk_000007.bin",
+        "chunkservers/cs3/chunk_000007.bin"
+      ],
+      "size": 65536,
+      "md5": "bb35132a92ad301c0eacfb1289437c30"
+    },
+    "8": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000008.bin",
+        "chunkservers/cs2/chunk_000008.bin",
+        "chunkservers/cs3/chunk_000008.bin"
+      ],
+      "size": 65536,
+      "md5": "f76c8c02941e627967efd47f54a1cbbf"
+    },
+    "9": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000009.bin",
+        "chunkservers/cs2/chunk_000009.bin",
+        "chunkservers/cs3/chunk_000009.bin"
+      ],
+      "size": 65536,
+      "md5": "c2dd70b5acc21aee26da3d00bc6eee7f"
+    },
+    "10": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000010.bin",
+        "chunkservers/cs2/chunk_000010.bin",
+        "chunkservers/cs3/chunk_000010.bin"
+      ],
+      "size": 65536,
+      "md5": "8b6d88076849351aa320fa28cb27ba97"
+    },
+    "11": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000011.bin",
+        "chunkservers/cs2/chunk_000011.bin",
+        "chunkservers/cs3/chunk_000011.bin"
+      ],
+      "size": 65536,
+      "md5": "32ad463385ec94f35a8f51b30ce992db"
+    },
+    "12": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000012.bin",
+        "chunkservers/cs2/chunk_000012.bin",
+        "chunkservers/cs3/chunk_000012.bin"
+      ],
+      "size": 65536,
+      "md5": "474df022c6ce5786552cbd2ccee361a7"
+    },
+    "13": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000013.bin",
+        "chunkservers/cs2/chunk_000013.bin",
+        "chunkservers/cs3/chunk_000013.bin"
+      ],
+      "size": 65536,
+      "md5": "13017cb88fc2947cd9708208d6a85355"
+    },
+    "14": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000014.bin",
+        "chunkservers/cs2/chunk_000014.bin",
+        "chunkservers/cs3/chunk_000014.bin"
+      ],
+      "size": 65536,
+      "md5": "15866271da30fbb1378503912b953fff"
+    },
+    "15": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000015.bin",
+        "chunkservers/cs2/chunk_000015.bin",
+        "chunkservers/cs3/chunk_000015.bin"
+      ],
+      "size": 65536,
+      "md5": "e0e03f56c45af5f8f2522554ddbef6aa"
+    },
+    "16": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000016.bin",
+        "chunkservers/cs2/chunk_000016.bin",
+        "chunkservers/cs3/chunk_000016.bin"
+      ],
+      "size": 65536,
+      "md5": "1c75dc9a084077b02a4820042bf31475"
+    },
+    "17": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000017.bin",
+        "chunkservers/cs2/chunk_000017.bin",
+        "chunkservers/cs3/chunk_000017.bin"
+      ],
+      "size": 65536,
+      "md5": "1167b4a05298afe2597c4d4048e4aa78"
+    },
+    "18": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000018.bin",
+        "chunkservers/cs2/chunk_000018.bin",
+        "chunkservers/cs3/chunk_000018.bin"
+      ],
+      "size": 65536,
+      "md5": "3b6c5f53ea20574c1f077b1b2158f615"
+    },
+    "19": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000019.bin",
+        "chunkservers/cs2/chunk_000019.bin",
+        "chunkservers/cs3/chunk_000019.bin"
+      ],
+      "size": 65536,
+      "md5": "55c73dc3b27942431b43b3d3709271ff"
+    },
+    "20": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000020.bin",
+        "chunkservers/cs2/chunk_000020.bin",
+        "chunkservers/cs3/chunk_000020.bin"
+      ],
+      "size": 65536,
+      "md5": "dbdc8b07b0201d1604dcc3957e923a2b"
+    },
+    "21": {
+      "replicas": [
+        "chunkservers/cs1/chunk_000021.bin",
+        "chunkservers/cs2/chunk_000021.bin",
+        "chunkservers/cs3/chunk_000021.bin"
+      ],
+      "size": 33359,
+      "md5": "90181108ca264f3523ef5cba92a68f16"
+    },
+    "22": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000022.bin",
+        "chunkservers\\cs2\\chunk_000022.bin",
+        "chunkservers\\cs3\\chunk_000022.bin"
+      ],
+      "size": 65536,
+      "md5": "c86640f51b2cba56f8757f6022a4ea98"
+    },
+    "23": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000023.bin",
+        "chunkservers\\cs2\\chunk_000023.bin",
+        "chunkservers\\cs3\\chunk_000023.bin"
+      ],
+      "size": 65536,
+      "md5": "2369c890f204555fa4e0f6912dc1d89d"
+    },
+    "24": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000024.bin",
+        "chunkservers\\cs2\\chunk_000024.bin",
+        "chunkservers\\cs3\\chunk_000024.bin"
+      ],
+      "size": 65536,
+      "md5": "d8b836081c0bbf77d0b8fbc8b0778350"
+    },
+    "25": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000025.bin",
+        "chunkservers\\cs2\\chunk_000025.bin",
+        "chunkservers\\cs3\\chunk_000025.bin"
+      ],
+      "size": 65536,
+      "md5": "2dbef0d5c131f52697db837d90e3d4c1"
+    },
+    "26": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000026.bin",
+        "chunkservers\\cs2\\chunk_000026.bin",
+        "chunkservers\\cs3\\chunk_000026.bin"
+      ],
+      "size": 65536,
+      "md5": "0c4f95729fbccd46bbc7db2df5ee8a14"
+    },
+    "27": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000027.bin",
+        "chunkservers\\cs2\\chunk_000027.bin",
+        "chunkservers\\cs3\\chunk_000027.bin"
+      ],
+      "size": 65536,
+      "md5": "04b73f60ba0829b57ee45956f97be351"
+    },
+    "28": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000028.bin",
+        "chunkservers\\cs2\\chunk_000028.bin",
+        "chunkservers\\cs3\\chunk_000028.bin"
+      ],
+      "size": 65536,
+      "md5": "bb35132a92ad301c0eacfb1289437c30"
+    },
+    "29": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000029.bin",
+        "chunkservers\\cs2\\chunk_000029.bin",
+        "chunkservers\\cs3\\chunk_000029.bin"
+      ],
+      "size": 65536,
+      "md5": "f76c8c02941e627967efd47f54a1cbbf"
+    },
+    "30": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000030.bin",
+        "chunkservers\\cs2\\chunk_000030.bin",
+        "chunkservers\\cs3\\chunk_000030.bin"
+      ],
+      "size": 65536,
+      "md5": "c2dd70b5acc21aee26da3d00bc6eee7f"
+    },
+    "31": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000031.bin",
+        "chunkservers\\cs2\\chunk_000031.bin",
+        "chunkservers\\cs3\\chunk_000031.bin"
+      ],
+      "size": 65536,
+      "md5": "8b6d88076849351aa320fa28cb27ba97"
+    },
+    "32": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000032.bin",
+        "chunkservers\\cs2\\chunk_000032.bin",
+        "chunkservers\\cs3\\chunk_000032.bin"
+      ],
+      "size": 65536,
+      "md5": "32ad463385ec94f35a8f51b30ce992db"
+    },
+    "33": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000033.bin",
+        "chunkservers\\cs2\\chunk_000033.bin",
+        "chunkservers\\cs3\\chunk_000033.bin"
+      ],
+      "size": 65536,
+      "md5": "474df022c6ce5786552cbd2ccee361a7"
+    },
+    "34": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000034.bin",
+        "chunkservers\\cs2\\chunk_000034.bin",
+        "chunkservers\\cs3\\chunk_000034.bin"
+      ],
+      "size": 65536,
+      "md5": "13017cb88fc2947cd9708208d6a85355"
+    },
+    "35": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000035.bin",
+        "chunkservers\\cs2\\chunk_000035.bin",
+        "chunkservers\\cs3\\chunk_000035.bin"
+      ],
+      "size": 65536,
+      "md5": "15866271da30fbb1378503912b953fff"
+    },
+    "36": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000036.bin",
+        "chunkservers\\cs2\\chunk_000036.bin",
+        "chunkservers\\cs3\\chunk_000036.bin"
+      ],
+      "size": 65536,
+      "md5": "e0e03f56c45af5f8f2522554ddbef6aa"
+    },
+    "37": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000037.bin",
+        "chunkservers\\cs2\\chunk_000037.bin",
+        "chunkservers\\cs3\\chunk_000037.bin"
+      ],
+      "size": 65536,
+      "md5": "1c75dc9a084077b02a4820042bf31475"
+    },
+    "38": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000038.bin",
+        "chunkservers\\cs2\\chunk_000038.bin",
+        "chunkservers\\cs3\\chunk_000038.bin"
+      ],
+      "size": 65536,
+      "md5": "1167b4a05298afe2597c4d4048e4aa78"
+    },
+    "39": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000039.bin",
+        "chunkservers\\cs2\\chunk_000039.bin",
+        "chunkservers\\cs3\\chunk_000039.bin"
+      ],
+      "size": 65536,
+      "md5": "3b6c5f53ea20574c1f077b1b2158f615"
+    },
+    "40": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000040.bin",
+        "chunkservers\\cs2\\chunk_000040.bin",
+        "chunkservers\\cs3\\chunk_000040.bin"
+      ],
+      "size": 65536,
+      "md5": "55c73dc3b27942431b43b3d3709271ff"
+    },
+    "41": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000041.bin",
+        "chunkservers\\cs2\\chunk_000041.bin",
+        "chunkservers\\cs3\\chunk_000041.bin"
+      ],
+      "size": 65536,
+      "md5": "dbdc8b07b0201d1604dcc3957e923a2b"
+    },
+    "42": {
+      "replicas": [
+        "chunkservers\\cs1\\chunk_000042.bin",
+        "chunkservers\\cs2\\chunk_000042.bin",
+        "chunkservers\\cs3\\chunk_000042.bin"
+      ],
+      "size": 33359,
+      "md5": "90181108ca264f3523ef5cba92a68f16"
+    }
+  },
+  "next_chunk_id": 43,
+  "version": 1
+}
